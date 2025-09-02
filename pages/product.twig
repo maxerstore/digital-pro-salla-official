@@ -1,0 +1,1 @@
+{% extends 'layouts/default.twig' %}{% block content %}<h1>{{ product.name }}</h1>{% if settings.show_instant_badge %}<div>🚀 {{ 'تسليم فوري' if store.language=='ar' else 'Instant Delivery' }}</div>{% endif %}{% endblock %}

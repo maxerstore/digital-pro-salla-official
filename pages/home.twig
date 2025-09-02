@@ -1,0 +1,1 @@
+{% extends 'layouts/default.twig' %}{% block content %}<section class='hero'><h1>{{ settings.hero_title_ar if store.language=='ar' else settings.hero_title_en }}</h1><p>{{ settings.hero_sub_ar if store.language=='ar' else settings.hero_sub_en }}</p><a class='cta' href='/categories'>{{ 'تصفح المنتجات' if store.language=='ar' else 'Browse Products' }}</a></section>{% endblock %}
